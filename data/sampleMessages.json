@@ -1,0 +1,12 @@
+[
+  {
+    "sender": "Student1",
+    "room": "general",
+    "text": "Hello everyone!"
+  },
+  {
+    "sender": "Student2",
+    "room": "general",
+    "text": "Hi! Ready for the FSD lab?"
+  }
+]
